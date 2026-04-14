@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>売上管理システム - Sales Report</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="売上レポート.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="sidebar-logo">
+          <i class="fas fa-chart-pie"></i>
+          <span>管理システム</span>
+        </div>
+        <nav class="sidebar-nav">
+          <ul>
+            <li>
+              <a href="#"
+                ><i class="fas fa-tachometer-alt"></i> ダッシュボード</a
+              >
+            </li>
+            <li class="active">
+              <a href="#"><i class="fas fa-chart-line"></i> 売上レポート</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-box"></i> 在庫管理</a>
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-users"></i> 顧客リスト</a>
+            </li>
+            <li>
+              <a href="#"
+                ><i class="fas fa-file-invoice-dollar"></i> 請求書作成</a
+              >
+            </li>
+            <li>
+              <a href="#"><i class="fas fa-cog"></i> 設定</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="sidebar-footer">
+          <p>© 2026 株式会社デモ</p>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="content-header">
+          <div class="header-title">
+            <h1>売上分析レポート</h1>
+            <p>期間: 2026年4月1日 〜 2026年4月30日</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-secondary">
+              <i class="fas fa-download"></i> PDF出力
+            </button>
+            <button class="btn btn-primary">
+              <i class="fas fa-plus"></i> 新規データ追加
+            </button>
+          </div>
+        </header>
+
+        <section class="kpi-section">
+          <div class="kpi-card">
+            <div class="kpi-info">
+              <span class="kpi-label">総売上高</span>
+              <span class="kpi-value">¥12,450,000</span>
+              <span class="kpi-trend trend-up"
+                ><i class="fas fa-caret-up"></i> 12.5%</span
+              >
+            </div>
+            <div class="kpi-icon bg-blue"><i class="fas fa-yen-sign"></i></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-info">
+              <span class="kpi-label">受注件数</span>
+              <span class="kpi-value">856 件</span>
+              <span class="kpi-trend trend-up"
+                ><i class="fas fa-caret-up"></i> 5.2%</span
+              >
+            </div>
+            <div class="kpi-icon bg-green">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-info">
+              <span class="kpi-label">平均客単価</span>
+              <span class="kpi-value">¥14,544</span>
+              <span class="kpi-trend trend-down"
+                ><i class="fas fa-caret-down"></i> 1.8%</span
+              >
+            </div>
+            <div class="kpi-icon bg-orange">
+              <i class="fas fa-user-tag"></i>
+            </div>
+          </div>
+        </section>
+
+        <section class="table-section">
+          <div class="table-header">
+            <h2>製品別売上詳細</h2>
+            <input
+              type="text"
+              placeholder="製品名で検索..."
+              class="table-search"
+            />
+          </div>
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>商品ID</th>
+                  <th>商品名</th>
+                  <th>販売数</th>
+                  <th>単価</th>
+                  <th>売上合計</th>
+                  <th>ステータス</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#PRO-001</td>
+                  <td>ハイエンドPCモニター</td>
+                  <td>45</td>
+                  <td>¥55,000</td>
+                  <td>¥2,475,000</td>
+                  <td><span class="badge badge-success">好調</span></td>
+                </tr>
+                <tr>
+                  <td>#PRO-002</td>
+                  <td>エルゴノミクスチェア</td>
+                  <td>12</td>
+                  <td>¥88,000</td>
+                  <td>¥1,056,000</td>
+                  <td><span class="badge badge-warning">安定</span></td>
+                </tr>
+                <tr>
+                  <td>#PRO-003</td>
+                  <td>メカニカルキーボード</td>
+                  <td>8</td>
+                  <td>¥15,000</td>
+                  <td>¥120,000</td>
+                  <td><span class="badge badge-danger">低下</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

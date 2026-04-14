@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>在庫確認 - Quản lý tồn kho</title>
+    <link rel="stylesheet" href="在庫.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>在庫確認システム</h1>
+
+      <div class="status-summary">
+        <div class="status-item available">有効在庫 : 120</div>
+        <div class="status-item reserved">予約済み : 15</div>
+        <div class="status-item out-of-stock">欠品 : 2</div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>商品ID</th>
+            <th>商品名</th>
+            <th>実在庫</th>
+            <th>有効在庫</th>
+            <th>状態</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>P001</td>
+            <td>Laptop Dell XPS</td>
+            <td>50</td>
+            <td>45</td>
+            <td><span class="badge in-stock">Còn hàng</span></td>
+          </tr>
+          <tr>
+            <td>P002</td>
+            <td>Bàn phím cơ</td>
+            <td>10</td>
+            <td>2</td>
+            <td><span class="badge low-stock">Sắp hết</span></td>
+          </tr>
+          <tr>
+            <td>P003</td>
+            <td>Chuột Logitech</td>
+            <td>0</td>
+            <td>0</td>
+            <td><span class="badge out-stock">Hết hàng</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
